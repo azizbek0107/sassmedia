@@ -1,0 +1,384 @@
+$main-color:#FF8A00;
+$box-color:#3FA72F;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav{
+    padding: 20px 0;
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        ul{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            li a{
+                font-family: "Poppins", sans-serif;
+                color: #000;
+                transition: all 0.3s ease-in-out;
+            }
+            li a:hover{
+                color: $main-color;
+            }
+        }
+        .logobtn{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            button{
+                color: #fff;
+                background-color: $main-color;
+                border: none;
+                border-radius: 20px;
+                padding: 10px 20px;
+                transition: all 0.3s ease-in-out;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color: $box-color;
+            }
+            .logotitle{
+                display: none;
+            }
+        }
+    }
+}
+.hero{
+    padding: 50px 0;
+    .container{
+        flex-wrap: wrap;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .foodtitle{
+            width: 50%;
+            button{
+                color: $main-color;
+                background-color: #ff880020;
+                border: none;
+                padding: 5px 15px;
+                border-radius: 15px;
+            }
+            h1{
+                width: 400px;
+                font-weight: 700;
+                font-size: 80px;
+                margin-bottom: 20px;
+            }
+            p{
+                font-weight: 400;
+                font-size: 20px;
+                margin-bottom: 50px;
+            }
+            .foodbtn{
+                display: flex;
+                gap:20px;
+                .button{
+                    border: none;
+                    border-radius: 25px;
+                    padding: 15px 25px;
+                    color: #fff;
+                    background-color: $main-color;
+                    cursor: pointer;
+                    transition: all 0.3s ease-in-out;
+                }
+                .button:hover{
+                    background-color: $box-color;
+                }
+            }
+        }
+        .foodimg{
+            width: 500px;
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
+.info{
+    background-color: #3fc66e1b;
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .foodinfo_img{
+            width: 50%;
+            img{
+                width: 100%;
+            }
+        }
+        .foodinfo{
+            width:50%;
+            h1{
+                font-weight: 700;
+                font-size: 80px;
+                margin-bottom: 30px;
+                span{
+                    color: $main-color;
+                }
+            }
+            p{
+                font-weight: 400;
+                font-size: 20px;
+                margin-bottom: 30px;
+            }
+            button{
+                color: #fff;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 20px;
+                background-color: $main-color;
+            }
+        }
+    }
+}
+.food_get{
+    .container{
+        padding: 60px 0;
+        h1{
+            text-align: center;
+            font-weight:700;
+            font-size: 80px;
+            margin-bottom: 30px;
+        }
+        .get_up{
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            button{
+                transition: all 0.5s ease-in-out;
+                border: none;
+                background-color: #d0ccc77a;
+                width: 230px;
+                padding: 15px 0;
+                border-radius: 30px;
+                transition: all 0.3s ease-in-out;
+            }
+            button:hover{
+                width:232px;
+                padding: 16px 0;
+                box-shadow: 2px 2px 10px #00000050;
+                background-color: #000;
+                color: #fff;
+            }
+        }
+        .food_price{
+            width: 100%;
+            flex-wrap: wrap;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            .price{
+                transition: all 0.5s ease-in-out;
+                position: relative;
+                overflow: hidden;
+                width: 380px;
+                background-color:#d0ccc77a;
+                padding: 20px;
+                border-radius: 20px;
+                img{
+                    margin: 0 auto;
+                    display: flex;
+                    margin-bottom:0;
+                    width: 80%;
+                }
+                h1{
+                    font-weight: 600;
+                    font-size: 30px;
+                    margin-bottom: 30px;
+                }
+                .star{
+                    transition: all 0.5s ease-in-out;
+                    left: -120px;
+                    bottom: 130px;
+                    position: absolute;
+                    display: flex;
+                    gap: 5px;
+                    i{
+                        color: $main-color;
+                    }
+                }
+                p{
+                    text-align: center;
+                    font-weight: 400;
+                    font-size: 14px;
+                    margin-bottom: 40px;
+                }
+                .pricebtn{
+                    display: flex;
+                    align-items: center;
+                    span{
+                        transition: all 0.5s ease-in-out;
+                        left: -100px;
+                        position: absolute;
+                        font-weight: 600;
+                        font-size: 25px;
+                    }
+                    button{
+                        transition: all 0.5s ease-in-out;
+                        position: absolute;
+                        border-radius: 25px;
+                        border: none;
+                        padding: 10px 15px;
+                        background-color: $main-color;
+                        right: -100px;
+                        bottom: 10px;
+                        color: #fff;
+                    }
+                    button:hover{
+                        background-color: $box-color;
+                        color: #fff;
+                    }
+                }
+            }
+            .price:hover{
+                box-shadow: 3px 3px 15px #0000007a;
+            }
+            .price:hover .star{
+                left: 115px;
+            }
+            .price:hover span{
+                left: 20px;
+            }
+            .price:hover button{
+                right: 20px;
+            }
+        }
+    }
+}
+.chef{
+    .container{
+        padding: 50px 0;
+        h1{
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 120px;
+        }
+        .chef_cook{
+            display: flex;
+            // flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .cook{
+            border-radius: 40px;
+            width: 32%;
+            padding: 10px;
+            img{
+                width: 100%;
+                margin-bottom: 20px;
+            }
+            h4{
+                text-align: center;
+                font-weight: 700;
+                font-size: 20px;
+                margin-bottom: 50px;
+            }
+            p{
+                text-align: center;
+                font-size: 17px;
+                font-weight: 500;
+                margin-bottom: 20px;
+                color: #A08D76;
+            }
+        }
+        .cook:hover{
+            box-shadow: 4px 4px 15px #05050589;
+        }
+    }
+}
+@media(max-width:1200px){
+    nav{
+        padding: 20px;
+    }
+    .hero{
+        padding: 50px 20px;
+    }
+    .container{
+        padding: 0 20px;
+    }
+    .food_get .container{
+        padding: 0 20px;
+    }
+}
+
+@media(max-width:850px){
+    nav .container ul{
+        display: none;
+    }
+    nav .container .logobtn .logotitle{
+        display:flex;
+    }
+    .hero{
+        .container{
+            .foodtitle{
+                width: 100%;
+                justify-content: space-between;
+                h1{
+                    width: 100%;
+                }
+            }
+            .foodimg{
+                display: flex;
+                margin: 0 auto;
+            }
+        }
+    }
+    .info{
+        .container{
+            flex-direction:column-reverse;
+            .foodinfo_img{
+                width: 100%;
+            }
+            .foodinfo{
+                width: 100%;
+            }
+        }
+    }
+    .food_get{
+        .container{
+            h1{
+                font-size: 55px;
+            }
+            .get_up{
+                justify-content: center;
+                flex-wrap: wrap;
+                display: flex;
+                gap: 15px;
+                button:nth-child(5){
+                    display: none;
+                }
+            }
+        }
+    }
+}
+@media(max-width:450px){
+    .hero{
+        .container{
+            .foodtitle{
+                h1{
+                font-size: 35px;
+                }
+            }
+        }
+    }
+    .info{
+        .container{
+            .foodinfo{
+                h1{
+                    font-size: 34px;
+                }
+            }
+        }
+    }
+}
